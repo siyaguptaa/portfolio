@@ -467,6 +467,34 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
   .hero-metrics{grid-template-columns:1fr 1fr;}
   .tc-spreads{padding:0 14px;}
 }
+@media (max-width: 768px) {
+
+  .hero,
+  .hero-content,
+  .hero-section {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  .grid,
+  .cards,
+  .projects-grid,
+  .case-study-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
 </style>
 </head>
 <body>
