@@ -337,6 +337,21 @@ section{position:relative;overflow:hidden;}
 .vogue-qsrc{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:18px;}
 
 /* ───────────────────────────────────────────────
+   UPBOTT
+─────────────────────────────────────────────── */
+#upbott{background:var(--char);padding:120px 80px;position:relative;}
+.ub-inner{max-width:860px;margin:0 auto;text-align:center;}
+.ub-ghost{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,10vw,8.5rem);font-weight:300;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(250,247,242,.12);line-height:.85;margin-bottom:44px;user-select:none;}
+.ub-role{display:inline-flex;align-items:center;gap:10px;font-size:.65rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:rgba(201,169,110,0.1);border:1px solid rgba(201,169,110,0.3);padding:8px 20px;margin-bottom:26px;}
+.ub-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:300;color:var(--ivory);margin:10px 0 22px;line-height:1.08;}
+.ub-body{font-size:.88rem;line-height:1.85;color:rgba(250,247,242,.55);max-width:600px;margin:0 auto 48px;}
+.ub-cards{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:52px;}
+.ub-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);padding:42px 36px;text-align:left;}
+.ub-q{font-family:'Cormorant Garamond',serif;font-size:3.5rem;color:var(--rose);line-height:.7;display:block;margin-bottom:18px;}
+.ub-qtext{font-family:'Playfair Display',serif;font-style:italic;font-size:.97rem;color:var(--ivory);line-height:1.65;}
+.ub-qsrc{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:18px;}
+
+/* ───────────────────────────────────────────────
    SKILLS
 ─────────────────────────────────────────────── */
 #skills{background:var(--cream);padding:120px 80px;}
@@ -449,6 +464,7 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
   .r-grid{grid-template-columns:1fr;}
   .r-card.featured{grid-column:span 1;}
   .vogue-cards{grid-template-columns:1fr;}
+  .ub-cards{grid-template-columns:1fr;}
   .why-grid{grid-template-columns:1fr 1fr;}
   .process-flow{flex-direction:column;}
   .ps::after{right:auto;bottom:-11px;top:auto;transform:translateX(-50%);content:'↓';left:50%;}
@@ -467,34 +483,6 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
   .hero-metrics{grid-template-columns:1fr 1fr;}
   .tc-spreads{padding:0 14px;}
 }
-@media (max-width: 768px) {
-
-  .hero,
-  .hero-content,
-  .hero-section {
-    flex-direction: column !important;
-    text-align: center !important;
-  }
-
-  img {
-    max-width: 100% !important;
-    height: auto !important;
-  }
-
-  .grid,
-  .cards,
-  .projects-grid,
-  .case-study-grid {
-    grid-template-columns: 1fr !important;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    overflow-x: hidden;
-  }
 </style>
 </head>
 <body>
@@ -521,6 +509,7 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
   <div class="nav-logo">S · G</div>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#upbott">Upbott</a></li>
     <li><a href="#travelwings">Travelwings</a></li>
     <li><a href="#tatacliq">Tata CLiQ</a></li>
     <li><a href="#zepto">Zepto</a></li>
@@ -588,10 +577,10 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
       <a href="#contact" class="btn-ghost">Contact Me</a>
     </div>
     <div class="hero-metrics">
-      <div class="metric-item"><div class="metric-num">200<sup>+</sup></div><div class="metric-label">SEO Pages</div></div>
-      <div class="metric-item"><div class="metric-num">95<sup>+</sup></div><div class="metric-label">Approved Articles</div></div>
+      <div class="metric-item"><div class="metric-num">800<sup>+</sup></div><div class="metric-label">Pages Published</div></div>
+      <div class="metric-item"><div class="metric-num" style="font-size:1.6rem">All</div><div class="metric-label">Approved</div></div>
       <div class="metric-item"><div class="metric-num">6<sup>+</sup></div><div class="metric-label">Int'l Markets</div></div>
-      <div class="metric-item"><div class="metric-num">3<sup>+</sup></div><div class="metric-label">Years Exp.</div></div>
+      <div class="metric-item"><div class="metric-num">6<sup>+</sup></div><div class="metric-label">Years Exp.</div></div>
     </div>
   </div>
   <div class="hero-right">
@@ -639,7 +628,7 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
     <div class="reveal">
       <div class="eyebrow" style="margin-bottom:20px">About</div>
       <h2 class="about-headline">Where strategy<br/>meets <em>story.</em></h2>
-      <p class="about-body">I am a Digital Marketing and SEO Content Specialist with experience across travel, fashion, luxury, editorial, FMCG, lifestyle and consumer-focused brands.<br/><br/>My expertise spans SEO, content strategy, digital marketing, audience research, campaign planning, analytics and performance-focused content creation. I combine storytelling with search intelligence and data insights to create content that not only ranks but drives meaningful business impact.</p>
+      <p class="about-body">I am a Digital Marketing and SEO Content Specialist with 6+ years of experience across travel, fashion, luxury, editorial, FMCG, lifestyle and consumer-focused brands — including my current role as SEO Manager at Upbott Consulting, leading SEO strategy for USA-based client KH Industries.<br/><br/>My expertise spans SEO, content strategy, digital marketing, audience research, campaign planning, analytics and performance-focused content creation. Across my career I've published 800+ pieces of approved content across 6 international markets, combining storytelling with search intelligence and data insights to create content that not only ranks but drives meaningful business impact.</p>
       <div class="tags">
         <span class="tag">Travel</span><span class="tag">Fashion</span><span class="tag">Luxury</span>
         <span class="tag">Beauty</span><span class="tag">Lifestyle</span><span class="tag">Editorial</span>
@@ -650,6 +639,7 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
     <div class="reveal">
       <div class="about-card">
         <ul class="about-roles">
+          <li>SEO Manager</li>
           <li>SEO Strategist</li>
           <li>Content Marketing Specialist</li>
           <li>Digital Marketing Professional</li>
@@ -682,12 +672,12 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
     <h2>The Work, Quantified</h2>
   </div>
   <div class="impact-grid">
-    <div class="ic reveal"><div class="ic-num">200<sup>+</sup></div><div class="ic-lbl">SEO Pages Created</div></div>
-    <div class="ic reveal"><div class="ic-num">95<sup>+</sup></div><div class="ic-lbl">Approved Articles</div></div>
+    <div class="ic reveal"><div class="ic-num">800<sup>+</sup></div><div class="ic-lbl">Pages Published</div></div>
+    <div class="ic reveal"><div class="ic-num" style="font-size:clamp(1.6rem,3vw,2.6rem);padding:6px 0">All</div><div class="ic-lbl">Approved</div></div>
     <div class="ic reveal"><div class="ic-num">6<sup>+</sup></div><div class="ic-lbl">International Markets</div></div>
     <div class="ic reveal"><div class="ic-num" style="font-size:clamp(1.6rem,3vw,2.6rem);padding:6px 0">AI <sup style="color:var(--rose);font-size:.9rem">Overview</sup></div><div class="ic-lbl">Visibility Achieved</div></div>
     <div class="ic reveal"><div class="ic-num">15<sup>+</sup></div><div class="ic-lbl">Content Categories</div></div>
-    <div class="ic reveal"><div class="ic-num">3<sup>+</sup></div><div class="ic-lbl">Years Experience</div></div>
+    <div class="ic reveal"><div class="ic-num">6<sup>+</sup></div><div class="ic-lbl">Years Experience</div></div>
   </div>
 </section>
 
@@ -714,6 +704,8 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
     <h2>Brands I've Built<br/>Experiences For</h2>
   </div>
   <div class="brands-strip reveal">
+    <div class="bp"><span class="bp-name">Upbott Consulting</span><span class="bp-dot"></span><span class="bp-note">SEO Management</span></div>
+    <div class="bp"><span class="bp-name">KH Industries (USA)</span><span class="bp-dot"></span><span class="bp-note">B2B SEO Strategy</span></div>
     <div class="bp"><span class="bp-name">Travelwings UAE</span><span class="bp-dot"></span><span class="bp-note">Travel</span></div>
     <div class="bp"><span class="bp-name">Tata CLiQ Luxury</span><span class="bp-dot"></span><span class="bp-note">Fashion &amp; Luxury</span></div>
     <div class="bp"><span class="bp-name">Zepto</span><span class="bp-dot"></span><span class="bp-note">FMCG &amp; D2C</span></div>
@@ -1180,6 +1172,41 @@ footer{background:var(--char);border-top:1px solid rgba(255,255,255,.06);padding
         <span class="vogue-q">"</span>
         <p class="vogue-qtext">The most powerful trend forecasts are built not on runway alone, but on the convergence of search intent, social velocity and the quiet desires audiences express through what they look for.</p>
         <div class="vogue-qsrc">Trend Analysis Methodology</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     UPBOTT CONSULTING
+══════════════════════════════════════════ -->
+<section id="upbott">
+  <!-- Decorative: gold stars right -->
+  <div class="deco fb" style="bottom:100px;right:80px;opacity:.3;">
+    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 30 L13.5 35 L18 35 L14.5 37.5 L16 42.5 L12 40 L8 42.5 L9.5 37.5 L6 35 L10.5 35Z" fill="#C9A96E" opacity=".5"/>
+      <path d="M46 15 L47.2 18.8 L51 18.8 L48 21 L49.2 24.8 L46 22.5 L42.8 24.8 L44 21 L41 18.8 L44.8 18.8Z" fill="#C9A96E" opacity=".4"/>
+      <circle cx="30" cy="48" r="2.5" fill="#C9A96E" opacity=".4"/>
+      <circle cx="46" cy="40" r="1.5" fill="#C9A96E" opacity=".35"/>
+    </svg>
+  </div>
+
+  <div class="ub-inner">
+    <div class="ub-ghost">UPBOTT</div>
+    <div class="eyebrow reveal" style="justify-content:center;margin-bottom:14px;color:var(--gold)">Case Study 06 · Current Role</div>
+    <div class="ub-role reveal">SEO Manager — Upbott Consulting</div>
+    <h2 class="ub-h2 reveal">Leading SEO Strategy<br/>for KH Industries, USA</h2>
+    <p class="ub-body reveal">As SEO Manager at Upbott Consulting, I lead end-to-end SEO strategy for KH Industries, a USA-based client — overseeing technical SEO, content architecture, keyword strategy and organic growth for the North American market. This role builds on 6+ years of SEO and content strategy across consumer and enterprise brands, applying the same data-driven approach to a B2B, US-market context.</p>
+    <div class="ub-cards">
+      <div class="ub-card reveal">
+        <span class="ub-q">"</span>
+        <p class="ub-qtext">Managing SEO for a US-based enterprise client meant rethinking strategy for an audience with different search intent, buying cycles and technical requirements than consumer brands.</p>
+        <div class="ub-qsrc">SEO Strategy Approach</div>
+      </div>
+      <div class="ub-card reveal">
+        <span class="ub-q">"</span>
+        <p class="ub-qtext">Every keyword and content decision ties back to measurable growth — building an SEO foundation that scales with the client's business goals across a competitive US market.</p>
+        <div class="ub-qsrc">Client Partnership — KH Industries</div>
       </div>
     </div>
   </div>
